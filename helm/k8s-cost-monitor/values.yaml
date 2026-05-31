@@ -1,0 +1,11 @@
+schedule: "0 8 * * 1"  # Every Monday at 8am
+
+image:
+  repository: ghcr.io/YOUR_USERNAME/k8s-cost-monitor
+  tag: latest
+  pullPolicy: IfNotPresent
+
+slack:
+  webhookUrl: ""  # Set via --set slack.webhookUrl=...
+
+namespaces: []  # Empty = all non-system namespaces
